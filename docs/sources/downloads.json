@@ -1,0 +1,59 @@
+[
+  {
+    "file": "kanpo-19470331-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962575/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-30",
+    "sha256": "cdf27e13a8f918d3d820a642ab203662d41be4ca160fc347ac4fce8ee58ce0ee",
+    "size": 3278233
+  },
+  {
+    "file": "kanpo-19470411-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962584/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-30",
+    "sha256": "367739160495395e5ef86ba46368dc3af2adfd80318b47f2903165273a52aa82",
+    "size": 2428231
+  },
+  {
+    "file": "kanpo-19470613-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962638/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-30",
+    "sha256": "83e26e01ce8f7c25cd696a31f38f643fd9286a21697fbb99a89ef48244c90be1",
+    "size": 3248967
+  },
+  {
+    "file": "kanpo-19470618-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962642/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-30",
+    "sha256": "534830e7479b0f12d05251675f0d920485a5ba720a7d5d673d8949ddd4af3595",
+    "size": 3323110
+  },
+  {
+    "file": "kanpo-20061222-g288-13.pdf",
+    "url": "https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880013.pdf",
+    "retrieved": "2026-12-30",
+    "sha256": "fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87",
+    "size": 31594
+  },
+  {
+    "file": "kanpo-20061222-g288-14.pdf",
+    "url": "https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880014.pdf",
+    "retrieved": "2026-12-30",
+    "sha256": "306bfaa5cdc921c9f98714a61d9362df6ba83e64d23caeedb6e993805e23d129",
+    "size": 30388
+  },
+  {
+    "file": "ndl-hourei-0000038770-2026-12-30.html",
+    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000038770",
+    "retrieved": "2026-12-30",
+    "sha256": "bc2c2e899a3bdb7895a9950e10793234c2c42cb8fc75ac851428d9a13c82bace",
+    "size": 40631
+  },
+  {
+    "file": "ndl-fulltext-2962575-2026-12-30.json",
+    "url": "https://dl.ndl.go.jp/api/fulltext/search",
+    "retrieved": "2026-12-30",
+    "sha256": "eec39071ce915d234e36251fe24832a0f84b46b4b9b0a00115cab57fffc005e2",
+    "size": 1080,
+    "note": "POSTの応答。検索語「法律に揭」「法律に掲」、対象pid/2962575"
+  }
+]

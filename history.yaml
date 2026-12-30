@@ -1,0 +1,278 @@
+schemaVersion: loj-history/v1alpha2
+record:
+  id: kfyevv8xbz
+  label: 教育基本法（昭和二十二年法律第二十五号）
+sources:
+- id: kanpo-19470331
+  kind: promulgation
+  title: 官報 第6061号 昭和22年3月31日（国立国会図書館デジタルコレクション pid/2962575）
+  uri: https://dl.ndl.go.jp/pid/2962575/1/2
+  glyphPreservation: preserved
+  artifacts:
+  - digest: sha256:cdf27e13a8f918d3d820a642ab203662d41be4ca160fc347ac4fce8ee58ce0ee
+    mediaType: image/jpeg
+    size: 3278233
+    part: 2コマ（210・211頁）
+    retrieved:
+      from: https://dl.ndl.go.jp/api/iiif/2962575/R0000002/full/full/0/default.jpg
+      at: '2026-12-30'
+- id: kanpo-19470411
+  kind: officialCorrection
+  title: 官報 第6070号 昭和22年4月11日 正誤（国立国会図書館デジタルコレクション pid/2962584）
+  uri: https://dl.ndl.go.jp/pid/2962584/1/1
+  glyphPreservation: preserved
+  artifacts:
+  - digest: sha256:367739160495395e5ef86ba46368dc3af2adfd80318b47f2903165273a52aa82
+    mediaType: image/jpeg
+    size: 2428231
+    part: 1コマ（77頁）
+    retrieved:
+      from: https://dl.ndl.go.jp/api/iiif/2962584/R0000001/full/full/0/default.jpg
+      at: '2026-12-30'
+- id: kanpo-19470613
+  kind: officialCorrection
+  title: 官報 第6122号 昭和22年6月13日 正誤（国立国会図書館デジタルコレクション pid/2962638）
+  uri: https://dl.ndl.go.jp/pid/2962638/1/2
+  glyphPreservation: preserved
+  artifacts:
+  - digest: sha256:83e26e01ce8f7c25cd696a31f38f643fd9286a21697fbb99a89ef48244c90be1
+    mediaType: image/jpeg
+    size: 3248967
+    part: 2コマ（94・95頁）
+    retrieved:
+      from: https://dl.ndl.go.jp/api/iiif/2962638/R0000002/full/full/0/default.jpg
+      at: '2026-12-30'
+- id: kanpo-19470618
+  kind: officialCorrection
+  title: 官報 第6126号 昭和22年6月18日 正誤（国立国会図書館デジタルコレクション pid/2962642）
+  uri: https://dl.ndl.go.jp/pid/2962642/1/2
+  glyphPreservation: preserved
+  artifacts:
+  - digest: sha256:534830e7479b0f12d05251675f0d920485a5ba720a7d5d673d8949ddd4af3595
+    mediaType: image/jpeg
+    size: 3323110
+    part: 2コマ（130・131頁）
+    retrieved:
+      from: https://dl.ndl.go.jp/api/iiif/2962642/R0000002/full/full/0/default.jpg
+      at: '2026-12-30'
+- id: goshomei
+  kind: other
+  title: 教育基本法・御署名原本・昭和二十二年・法律第二五号（国立公文書館デジタルアーカイブ。2026年12月30日閲覧）
+  uri: https://www.digital.archives.go.jp/file/681071
+  glyphPreservation: preserved
+- id: kanpo-20061222
+  kind: promulgation
+  title: 官報 号外第288号 平成18年12月22日 13・14頁 教育基本法（平成18年法律第120号）（内閣府の官報発行サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880013.pdf
+  glyphPreservation: preserved
+  artifacts:
+  - digest: sha256:fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87
+    mediaType: application/pdf
+    size: 31594
+    part: 13頁
+    retrieved:
+      from: https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880013.pdf
+      at: '2026-12-30'
+  - digest: sha256:306bfaa5cdc921c9f98714a61d9362df6ba83e64d23caeedb6e993805e23d129
+    mediaType: application/pdf
+    size: 30388
+    part: 14頁
+    retrieved:
+      from: https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880014.pdf
+      at: '2026-12-30'
+- id: ndl-hourei
+  kind: index
+  title: 国立国会図書館 日本法令索引 教育基本法（昭和22年3月31日法律第25号）の法令沿革（2026年12月30日閲覧）
+  uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000038770
+  artifacts:
+  - digest: sha256:bc2c2e899a3bdb7895a9950e10793234c2c42cb8fc75ac851428d9a13c82bace
+    mediaType: text/html
+    size: 40631
+    retrieved:
+      from: https://hourei.ndl.go.jp/simple/detail?lawId=0000038770
+      at: '2026-12-30'
+- id: ndl-fulltext
+  kind: other
+  title: 国立国会図書館デジタルコレクション 全文検索の応答 pid/2962575「法律に揭」（OCRによる文字。2026年12月30日取得）
+  uri: https://dl.ndl.go.jp/api/fulltext/search
+  artifacts:
+  - digest: sha256:eec39071ce915d234e36251fe24832a0f84b46b4b9b0a00115cab57fffc005e2
+    mediaType: application/json
+    size: 1080
+    retrieved:
+      from: https://dl.ndl.go.jp/api/fulltext/search
+      at: '2026-12-30'
+relations:
+- id: rel-h18-120
+  type: totallyRevises
+  from:
+    id: dce95bjpjm
+    label: 教育基本法（平成十八年法律第百二十号）
+  promulgated:
+    state: date
+    value: '2006-12-22'
+    raw: 平成18年12月22日
+    precision: day
+    evidence:
+    - source: kanpo-20061222
+      locator: 13頁 欄外の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-20061222
+    locator: 13頁 制定文「教育基本法（昭和二十二年法律第二十五号）の全部を改正する。」
+    artifacts:
+    - sha256:fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 全部
+    effective:
+      state: derived
+      raw: この法律は、公布の日から施行する。
+      rule: 公布の日から
+      calc:
+        op: sameDay
+      base:
+        state: date
+        value: '2006-12-22'
+        raw: 平成18年12月22日
+        precision: day
+        evidence:
+        - source: kanpo-20061222
+          locator: 13頁 欄外の発行日
+        verification:
+          state: confirmed
+      value: '2006-12-22'
+      evidence:
+      - source: kanpo-20061222
+        locator: 14頁 附則第一項
+        artifacts:
+        - sha256:306bfaa5cdc921c9f98714a61d9362df6ba83e64d23caeedb6e993805e23d129
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20061222
+      locator: 13頁 制定文
+      artifacts:
+      - sha256:fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87
+    verification:
+      state: confirmed
+revisions:
+- id: nh7mm099
+  label: 制定（昭和22年4月11日・6月13日・6月18日官報正誤反映）
+  origin: enactment
+  effective:
+    state: derived
+    raw: この法律は、公布の日から、これを施行する。
+    rule: 公布の日から
+    calc:
+      op: sameDay
+    base:
+      state: date
+      value: '1947-03-31'
+      raw: 昭和二十二年三月三十一日
+      precision: day
+      evidence:
+      - source: kanpo-19470331
+        locator: 2コマ 210頁 欄外の発行日
+      verification:
+        state: confirmed
+    value: '1947-03-31'
+    evidence:
+    - source: kanpo-19470331
+      locator: 2コマ 211頁3段 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: noneConfirmed
+    evidence:
+    - source: kanpo-19470331
+      locator: 2コマ 211頁3段 附則
+  text:
+    status: complete
+    sources:
+    - source: kanpo-19470331
+      locator: 2コマ 210頁5段〜211頁3段 法律第二十五号（題名から附則まで）
+      artifacts:
+      - sha256:cdf27e13a8f918d3d820a642ab203662d41be4ca160fc347ac4fce8ee58ce0ee
+    - source: kanpo-19470411
+      locator: 1コマ 77頁4段 正誤（第六條）
+      artifacts:
+      - sha256:367739160495395e5ef86ba46368dc3af2adfd80318b47f2903165273a52aa82
+    - source: kanpo-19470613
+      locator: 2コマ 95頁3段 正誤（第六條第二項）
+      artifacts:
+      - sha256:83e26e01ce8f7c25cd696a31f38f643fd9286a21697fbb99a89ef48244c90be1
+    - source: kanpo-19470618
+      locator: 2コマ 130頁3段 正誤（第六條）
+      artifacts:
+      - sha256:534830e7479b0f12d05251675f0d920485a5ba720a7d5d673d8949ddd4af3595
+    glyphCheck: unverified
+    glyphNotes: versions/nh7mm099/glyphs.yaml
+    variances:
+    - scope:
+        text: 第六條第一項「法律に定める法人」
+      readings:
+      - source: kanpo-19470331
+        locator: 2コマ 211頁1段 第六條第一項
+        raw: 法律の定める法人
+      - source: goshomei
+        locator: 第六條第一項
+        raw: 法律に定める法人
+      verification:
+        state: confirmed
+      resolvedBy:
+        source: kanpo-19470411
+        locator: 1コマ 77頁4段 正誤
+        artifacts:
+        - sha256:367739160495395e5ef86ba46368dc3af2adfd80318b47f2903165273a52aa82
+    - scope:
+        text: 第六條第二項「全体の奉仕者」
+      readings:
+      - source: kanpo-19470331
+        locator: 2コマ 211頁1段 第六條第二項
+        raw: 全体の奉仕者者
+      - source: goshomei
+        locator: 第六條第二項
+        raw: 全体の奉仕者
+      verification:
+        state: confirmed
+      resolvedBy:
+        source: kanpo-19470411
+        locator: 1コマ 77頁4段 正誤
+        artifacts:
+        - sha256:367739160495395e5ef86ba46368dc3af2adfd80318b47f2903165273a52aa82
+    - scope:
+        text: 第六條第二項「身分は、尊重され」
+      readings:
+      - source: kanpo-19470331
+        locator: 2コマ 211頁2段 第六條第二項
+        raw: 身分は尊重され
+      - source: goshomei
+        locator: 第六條第二項
+        raw: 身分は、尊重され
+      verification:
+        state: confirmed
+      resolvedBy:
+        source: kanpo-19470613
+        locator: 2コマ 95頁3段 正誤
+        artifacts:
+        - sha256:83e26e01ce8f7c25cd696a31f38f643fd9286a21697fbb99a89ef48244c90be1
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和22年3月から12月までの官報を国立国会図書館デジタルコレクションの全文検索（OCR）で調べ、正誤3件（4月11日、6月13日、6月18日）を見つけて反映した。検索に掛からない正誤がありうることと、昭和23年以後を調べていないことから、調査済みとはしない
+  status: active
+termination:
+- type: totallyRevised
+  relation: rel-h18-120
+coverage:
+  state: confirmed
+  surveyed:
+  - text: 日本法令索引の法令沿革は、平成18年12月22日号外法律第120号による全部改正の1件だけで、効力を効力なしとする。途中の一部改正の記録はない。
+    evidence:
+    - source: ndl-hourei
+      locator: 1. 法令・法案の基本情報（効力）、2. 法令沿革（1件）

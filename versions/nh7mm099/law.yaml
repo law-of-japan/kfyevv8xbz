@@ -1,0 +1,16 @@
+schemaVersion: loj/v1alpha4
+law:
+  id: kfyevv8xbz
+  title: 敎育基本法
+  type: act
+  number: 法律第二十五号
+  promulgatedAt: '1947-03-31'
+  language: ja
+supplements:
+- key: original
+  title: 附　則
+documents:
+- path: main.md
+  parent: main
+- path: supplement.md
+  parent: supplement/original

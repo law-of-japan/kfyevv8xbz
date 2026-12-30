@@ -1,0 +1,469 @@
+schemaVersion: loj-glyphs/v1alpha3
+revision: nh7mm099
+notes:
+- id: g1
+  node: kfyevv8xbz/preamble
+  offset: 42
+  recorded: 類
+  kind: ambiguous
+  candidates:
+  - 類
+  - 類
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 前文
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g2
+  node: kfyevv8xbz/preamble
+  offset: 44
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 前文
+  verification:
+    state: confirmed
+- id: g3
+  node: kfyevv8xbz/preamble
+  offset: 45
+  recorded: 祉
+  kind: ambiguous
+  candidates:
+  - 祉
+  - 祉
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 前文
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g4
+  node: kfyevv8xbz/preamble
+  offset: 102
+  recorded: 嚴
+  kind: variance
+  candidates:
+  - 嚴
+  - 厳
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 前文
+  - source: goshomei
+    locator: 前文
+  verification:
+    state: unverified
+    reason: 官報の画像では上の部分に口が二つ並んで見え、御署名原本の画像（国立公文書館の閲覧画面で見た）では厳と読める。人の確認を受けていない
+- id: g5
+  node: kfyevv8xbz/preamble
+  offset: 184
+  recorded: 精
+  kind: ambiguous
+  candidates:
+  - 精
+  - 精
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 前文
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g6
+  node: kfyevv8xbz/preamble
+  offset: 185
+  recorded: 神
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 前文
+  verification:
+    state: confirmed
+- id: g7
+  node: kfyevv8xbz/main/article/1/paragraph/1
+  offset: 22
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 第一條
+  verification:
+    state: confirmed
+- id: g8
+  node: kfyevv8xbz/main/article/1/paragraph/1
+  offset: 27
+  recorded: 者
+  kind: ambiguous
+  candidates:
+  - 者
+  - 者
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 第一條
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g9
+  node: kfyevv8xbz/main/article/1/paragraph/1
+  offset: 52
+  recorded: 勤
+  kind: ambiguous
+  candidates:
+  - 勤
+  - 勤
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 第一條
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g10
+  node: kfyevv8xbz/main/article/1/paragraph/1
+  offset: 65
+  recorded: 精
+  kind: ambiguous
+  candidates:
+  - 精
+  - 精
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 第一條
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g11
+  node: kfyevv8xbz/main/article/1/paragraph/1
+  offset: 66
+  recorded: 神
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 210頁5段 第一條
+  verification:
+    state: confirmed
+- id: g12
+  node: kfyevv8xbz/main/article/2/paragraph/1
+  offset: 73
+  recorded: 精
+  kind: ambiguous
+  candidates:
+  - 精
+  - 精
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第二條
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g13
+  node: kfyevv8xbz/main/article/2/paragraph/1
+  offset: 74
+  recorded: 神
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第二條
+  verification:
+    state: confirmed
+- id: g14
+  node: kfyevv8xbz/main/article/3/paragraph/1
+  offset: 57
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第三條第一項
+  verification:
+    state: confirmed
+- id: g15
+  node: kfyevv8xbz/main/article/3/paragraph/1
+  offset: 63
+  recorded: 経
+  kind: ambiguous
+  candidates:
+  - 経
+  - 經
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第三條第一項
+  - source: goshomei
+    locator: 第三條第一項
+  verification:
+    state: unverified
+    reason: 官報の画像では右の部分がつぶれて決められない。御署名原本の画像（国立公文書館の閲覧画面で見た）では経と読めるので、経と判断した
+- id: g16
+  node: kfyevv8xbz/main/article/3/paragraph/2
+  offset: 24
+  recorded: 経
+  kind: ambiguous
+  candidates:
+  - 経
+  - 經
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第三條第二項
+  - source: goshomei
+    locator: 第三條第二項
+  verification:
+    state: unverified
+    reason: 官報の画像では右の部分がつぶれて決められない。御署名原本の画像（国立公文書館の閲覧画面で見た）では経と読めるので、経と判断した
+- id: g17
+  node: kfyevv8xbz/main/article/3/paragraph/2
+  offset: 36
+  recorded: 難
+  kind: ambiguous
+  candidates:
+  - 難
+  - 難
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第三條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g18
+  node: kfyevv8xbz/main/article/3/paragraph/2
+  offset: 38
+  recorded: 者
+  kind: ambiguous
+  candidates:
+  - 者
+  - 者
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第三條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g19
+  node: kfyevv8xbz/main/article/3/paragraph/2
+  offset: 44
+  recorded: 奬
+  kind: ambiguous
+  candidates:
+  - 奬
+  - 獎
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第三條第二項
+  - source: goshomei
+    locator: 第三條第二項
+  verification:
+    state: unverified
+    reason: 官報の画像では下の部分に点があるかを決められない。御署名原本の画像（国立公文書館の閲覧画面で見た）では「大」と読めるので、奬と判断した
+- id: g20
+  node: kfyevv8xbz/main/article/4/paragraph/2
+  offset: 38
+  recorded: 徵
+  kind: ambiguous
+  candidates:
+  - 徵
+  - 徴
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1段 第四條第二項
+  - source: goshomei
+    locator: 第四條第二項
+  verification:
+    state: unverified
+    reason: 官報の画像では中央の部分がつぶれて決められない。御署名原本の画像（国立公文書館の閲覧画面で見た）の字形から、徵と判断した
+- id: g21
+  node: kfyevv8xbz/main/article/6/paragraph/2
+  offset: 18
+  recorded: 者
+  kind: ambiguous
+  candidates:
+  - 者
+  - 者
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁1・2段 第六條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g22
+  node: kfyevv8xbz/main/article/7
+  field: display
+  offset: 4
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條見出し
+  verification:
+    state: confirmed
+- id: g23
+  node: kfyevv8xbz/main/article/7/paragraph/1
+  offset: 6
+  recorded: 勤
+  kind: ambiguous
+  candidates:
+  - 勤
+  - 勤
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條第一項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g24
+  node: kfyevv8xbz/main/article/7/paragraph/1
+  offset: 14
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條第一項
+  verification:
+    state: confirmed
+- id: g25
+  node: kfyevv8xbz/main/article/7/paragraph/1
+  offset: 41
+  recorded: 奬
+  kind: ambiguous
+  candidates:
+  - 奬
+  - 獎
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條第一項
+  - source: goshomei
+    locator: 第七條第一項
+  verification:
+    state: unverified
+    reason: 官報の画像では下の部分に点があるかを決められない。御署名原本の画像（国立公文書館の閲覧画面で見た）では「大」と読めるので、奬と判断した
+- id: g26
+  node: kfyevv8xbz/main/article/7/paragraph/2
+  offset: 13
+  recorded: 館
+  kind: ambiguous
+  candidates:
+  - 館
+  - 館
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g27
+  node: kfyevv8xbz/main/article/7/paragraph/2
+  offset: 17
+  recorded: 館
+  kind: ambiguous
+  candidates:
+  - 館
+  - 館
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g28
+  node: kfyevv8xbz/main/article/7/paragraph/2
+  offset: 21
+  recorded: 館
+  kind: ambiguous
+  candidates:
+  - 館
+  - 館
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第七條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g29
+  node: kfyevv8xbz/main/article/9/paragraph/1
+  offset: 6
+  recorded: 寛
+  kind: ambiguous
+  candidates:
+  - 寛
+  - 寬
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第九條第一項
+  - source: goshomei
+    locator: 第九條第一項
+  verification:
+    state: unverified
+    reason: 官報の画像では右下に点があるかを決められない。御署名原本の画像（国立公文書館の閲覧画面で見た）にも点は見えないので、寛と判断した
+- id: g30
+  node: kfyevv8xbz/main/article/9/paragraph/1
+  offset: 16
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第九條第一項
+  verification:
+    state: confirmed
+- id: g31
+  node: kfyevv8xbz/main/article/10/paragraph/2
+  offset: 29
+  recorded: 諸
+  kind: ambiguous
+  candidates:
+  - 諸
+  - 諸
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第十條第二項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g32
+  node: kfyevv8xbz/main/article/11/paragraph/1
+  offset: 5
+  recorded: 揭
+  kind: ambiguous
+  candidates:
+  - 揭
+  - 掲
+  basis: provisional
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第十一條
+  - source: ndl-fulltext
+    locator: 「法律に揭」の一致箇所（cid a7e4eaef-38bb-4e96-a646-e01cf287a5c4）
+  verification:
+    state: unverified
+    reason: 官報の画像でも御署名原本の閲覧画面の画像でも決められない。同じ号の210頁4段にある皇室令第九号の同じ字も決められない。国立国会図書館の全文検索（OCR）が置いている字を仮に置いた
+- id: g33
+  node: kfyevv8xbz/main/article/11/paragraph/1
+  offset: 8
+  recorded: 諸
+  kind: ambiguous
+  candidates:
+  - 諸
+  - 諸
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470331
+    locator: 2コマ 211頁2段 第十一條
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
